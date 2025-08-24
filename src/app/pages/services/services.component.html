@@ -1,0 +1,29 @@
+<section class="services-section">
+  <div class="container">
+        <!-- Breadcrumb and Header Section -->
+        <div class="breadcrumb-header d-flex align-items-center justify-content-between mb-4">
+          <h1 class="section-title">Our Services</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item">
+                <a href="home">Home</a>
+              </li>
+              <li class="breadcrumb-item active" aria-current="page">Services</li>
+            </ol>
+          </nav>
+        </div>
+    <div class="section-header">
+      <h2>All Professional We are Offering Best Solutions & Services</h2>
+    </div>
+    <div class="services-cards">
+      <div *ngFor="let service of services" class="service-card"> <!--used to loop the div  -->
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.description }}</p>
+        <div class="icon">
+          <img [src]="service.icon" alt="{{ service.title }}">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
